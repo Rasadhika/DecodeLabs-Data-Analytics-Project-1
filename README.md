@@ -7,15 +7,12 @@ This project focuses on cleaning a raw e-commerce orders dataset by identifying 
 
 ### Dataset Overview
 
-Property ----   Details 
-
-File     ----  Dataset for Data Analytics.xlsx
-
-Rows    ----  1,200
-
-Columns   ----  14
-
-Date Range    ----  January 2023 – June 2025
+| Property |   Details |
+| ---- | ---|
+| File  |  Dataset for Data Analytics.xlsx |
+|Rows   |  1,200 |
+|Columns |  14 |
+| Date Range   |  January 2023 – June 2025 |
 
 ### Data Cleaning Steps
 
